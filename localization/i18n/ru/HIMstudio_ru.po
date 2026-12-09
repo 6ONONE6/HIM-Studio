@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OrcaSlicer V2.5.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 14:21+0800\n"
+"POT-Creation-Date: 2026-12-08 17:03+0800\n"
 "PO-Revision-Date: 2026-02-25 13:38+0300\n"
 "Last-Translator: Felix14_v2\n"
 "Language-Team: Felix14_v2 (ДС/ТГ: @felix14_v2, почта: aleks111001@list.ru), Andylg <andylg@yandex.ru>\n"
@@ -2437,6 +2437,77 @@ msgstr "Запрос плагинов…"
 msgid "Loading user presets…"
 msgstr "Загрузка пользовательских профилей…"
 
+msgid "The latest version: "
+msgstr ""
+
+msgid "Current version: "
+msgstr ""
+
+msgid "New version found!"
+msgstr ""
+
+msgid "Check for update error: "
+msgstr ""
+
+msgid "New Version Check"
+msgstr ""
+
+msgid "HIM Profiles - Incompatible"
+msgstr ""
+
+#, c-format, boost-format
+msgid ""
+"A new HIM profiles package is available. Update now?\n"
+"\n"
+"%s ---> %s\n"
+"\n"
+msgstr ""
+
+msgid "Notes:\n"
+msgstr ""
+
+msgid "HIM Profiles Update Available"
+msgstr ""
+
+msgid "Check for HIM profiles update error: "
+msgstr ""
+
+msgid "HIM Profiles Update Check"
+msgstr ""
+
+msgid "HIM Profiles Update"
+msgstr ""
+
+# AI Translated
+msgid "Preparing..."
+msgstr "Подготовка..."
+
+msgid "Downloading configuration package..."
+msgstr ""
+
+msgid "Verifying package integrity..."
+msgstr ""
+
+msgid "Extracting configuration package..."
+msgstr ""
+
+msgid "Installing configuration package..."
+msgstr ""
+
+#, c-format, boost-format
+msgid ""
+"HIM profiles have been updated to %s.\n"
+"\n"
+"Please restart the application to apply changes."
+msgstr ""
+
+msgid "HIM Profiles Updated"
+msgstr ""
+
+#, c-format, boost-format
+msgid "Update failed: %s"
+msgstr ""
+
 msgid "Retrieving printer information, please try again later."
 msgstr "Получение информации о принтере, попробуйте позднее."
 
@@ -4426,14 +4497,14 @@ msgstr "Copyright"
 msgid "License"
 msgstr "Лицензия"
 
-msgid "Orca Slicer is licensed under "
-msgstr "Orca Slicer распространяется под лицензией "
+msgid "HIM Studio is licensed under "
+msgstr ""
 
 msgid "GNU Affero General Public License, version 3"
 msgstr "GNU Affero General Public третьей версии"
 
-msgid "Orca Slicer is based on PrusaSlicer and BambuStudio"
-msgstr "Orca Slicer основан на PrusaSlicer и BambuStudio"
+msgid "HIM Studio is based on OrcaSlicer"
+msgstr ""
 
 msgid "Libraries"
 msgstr "Библиотеки"
@@ -4451,18 +4522,23 @@ msgstr "О программе %s"
 msgid "Build %s"
 msgstr "Сборка %s"
 
-# Не знаю, как тут лучше красиво сформулировать по-русски, может потом кто-то исправит (или я сам сюда вернусь). Текст почти лирический, попытался это передать.
-msgid "Open-source slicing stands on a tradition of collaboration and attribution. Slic3r, created by Alessandro Ranellucci and the RepRap community, laid the foundation. PrusaSlicer by Prusa Research built on that work, Bambu Studio forked from PrusaSlicer, and SuperSlicer extended it with community-driven enhancements. Each project carried the work of its predecessors forward, crediting those who came before."
-msgstr "Разработчики и сообщество OrcaSlicer придерживаются идей открытости, совместной работы и взаимоуважения. Основоположником стал Slic3r, созданный в 2011 году Alessandro Ranellucci и сообществом RepRap. Компания Prusa Research основала на нём PrusaSlicer, от которого позднее ответвились Bambu Studio и SuperSlicer, вобравший в себя множество улучшений от сообщества. Каждый из них продолжал дело своих предшественников, отдавая должное тем, кто нёс его сквозь время."
+msgid "HIM-Studio is based on OrcaSlicer."
+msgstr ""
 
-msgid "OrcaSlicer began in that same spirit, drawing from PrusaSlicer, BambuStudio, SuperSlicer, and CuraSlicer. But it has since grown far beyond its origins — introducing advanced calibration tools, precise wall and seam control and hundreds of other features."
-msgstr "OrcaSlicer начинал свой путь с тем же замыслом, опираясь на PrusaSlicer, Bambu Studio, SuperSlicer и Cura. Но с тех пор проект развился далеко за пределы своих истоков, привнеся в сферу печати расширенные инструменты калибровок, обработки швов, поверхностей и сотни других функций."
+msgid "OrcaSlicer is based on BambuStudio, PrusaSlicer, and SuperSlicer."
+msgstr ""
 
-msgid "Today, OrcaSlicer is the most widely used and actively developed open-source slicer in the 3D printing community. Many of its innovations have been adopted by other slicers, making it a driving force for the entire industry."
-msgstr "В наши дни OrcaSlicer – самый прогрессивный и распространённый в сообществе слайсер с открытым исходным кодом. Благодаря множеству инноваций он становится основой других слайсеров и движущей силой всей индустрии 3D-печати."
+msgid "BambuStudio is originally based on PrusaSlicer by PrusaResearch."
+msgstr ""
 
-msgid "Copyright(C) 2026 OrcaSlicer Pte Ltd All Rights Reserved"
-msgstr "Copyright(C) 2026 OrcaSlicer Pte Ltd. Все права защищены"
+msgid "PrusaSlicer is originally based on Slic3r by Alessandro Ranellucci."
+msgstr ""
+
+msgid "Slic3r was created by Alessandro Ranellucci with the help of many other contributors."
+msgstr ""
+
+msgid "Copyright(C) 2026 HIM All Rights Reserved"
+msgstr ""
 
 msgid "Script plugin skipped."
 msgstr "Плагин-скрипт пропущен."
@@ -10552,8 +10628,8 @@ msgstr "Открытие ссылок %s://"
 
 #. TRN The first %s is a URL scheme, for example "prusaslicer"; the second is a website name.
 #, c-format, boost-format
-msgid "Associate %s:// with OrcaSlicer so that Orca can open models from %s"
-msgstr "Открывать ссылки %s:// в OrcaSlicer, чтобы программа могла открывать модели с %s"
+msgid "Associate %s:// with HIM-Studio so that HIM-Studio can open models from %s"
+msgstr ""
 
 msgid "Current Association: "
 msgstr "Открывается в "
@@ -10591,14 +10667,14 @@ msgstr "Задание страницы, открываемой при запу�
 msgid "Enable dark Mode"
 msgstr "Тёмная тема"
 
-msgid "Allow only one OrcaSlicer instance"
-msgstr "Только один экземпляр программы"
+msgid "Allow only one HIM Studio instance"
+msgstr ""
 
 msgid "On OSX there is always only one instance of app running by default. However it is allowed to run multiple instances of same app from the command line. In such case this settings will allow only one instance."
 msgstr "В OSX по умолчанию всегда работает только один экземпляр приложения. Однако из командной строки можно запускать несколько экземпляров одного и того же приложения. В таком случае эти настройки разрешат работу только одного экземпляра."
 
-msgid "If this is enabled, when starting OrcaSlicer and another instance of the same OrcaSlicer is already running, that instance will be reactivated instead."
-msgstr "Если включено, разрешена работа только одного экземпляра той же самой версии программы."
+msgid "If this is enabled, when starting HIM-Studio and another instance of the same HIM-Studio is already running, that instance will be reactivated instead."
+msgstr ""
 
 msgid "Show splash screen"
 msgstr "Показывать заставку при запуске"
@@ -10835,8 +10911,8 @@ msgstr "Отображать окно настроек размера при д�
 msgid "Auto slice after changes"
 msgstr "Повторная нарезка после изменения настроек"
 
-msgid "If enabled, OrcaSlicer will re-slice automatically whenever slicing-related settings change."
-msgstr "Автоматически запускать нарезку при внесении изменений в настройки через заданный промежуток времени."
+msgid "If enabled, HimStudio will re-slice automatically whenever slicing-related settings change."
+msgstr ""
 
 msgid "Delay in seconds before auto slicing starts, allowing multiple edits to be grouped. Use 0 to slice immediately."
 msgstr "Ожидание перед запуском нарезки, позволяет вносить несколько изменений подряд. 0 – запускать без ожидания."
@@ -11305,8 +11381,8 @@ msgstr "Выберите версию сетевого плагина для з�
 msgid "Associate"
 msgstr "Ассоциации"
 
-msgid "Associate files to OrcaSlicer"
-msgstr "Открытие файлов по умолчанию"
+msgid "Associate files to HimStudio"
+msgstr ""
 
 msgid "File associations for the Microsoft Store version are managed by Windows Settings."
 msgstr "Ассоциации файлов с версией для Microsoft Store управляются через настройки Windows."
@@ -11314,32 +11390,32 @@ msgstr "Ассоциации файлов с версией для Microsoft Sto
 msgid "Open Windows Default Apps Settings"
 msgstr "Перейти в настройки"
 
-msgid "Associate 3MF files to OrcaSlicer"
-msgstr "Открывать файлы 3MF в OrcaSlicer"
+msgid "Associate 3MF files to HimStudio"
+msgstr ""
 
-msgid "If enabled, this sets OrcaSlicer as the default application to open 3MF files."
-msgstr "Назначить OrcaSlicer приложением по умолчанию для открытия файлов 3MF."
+msgid "If enabled, this sets HimStudio as the default application to open 3MF files."
+msgstr ""
 
-msgid "Associate DRC files to OrcaSlicer"
-msgstr "Открывать файлы DRC в OrcaSlicer"
+msgid "Associate DRC files to HimStudio"
+msgstr ""
 
-msgid "If enabled, sets OrcaSlicer as default application to open DRC files."
-msgstr "Назначить OrcaSlicer приложением по умолчанию для открытия файлов DRC."
+msgid "If enabled, sets HimStudio as default application to open DRC files."
+msgstr ""
 
-msgid "Associate STL files to OrcaSlicer"
-msgstr "Открывать файлы STL в OrcaSlicer"
+msgid "Associate STL files to HimStudio"
+msgstr ""
 
-msgid "If enabled, this sets OrcaSlicer as the default application to open STL files."
-msgstr "Назначить OrcaSlicer приложением по умолчанию для открытия файлов STL."
+msgid "If enabled, this sets HimStudio as the default application to open STL files."
+msgstr ""
 
-msgid "Associate STEP files to OrcaSlicer"
-msgstr "Открывать файлы STEP в OrcaSlicer"
+msgid "Associate STEP files to HimStudio"
+msgstr ""
 
-msgid "If enabled, this sets OrcaSlicer as the default application to open STEP files."
-msgstr "Назначить OrcaSlicer приложением по умолчанию для открытия файлов STEP."
+msgid "If enabled, this sets HimStudio as the default application to open STEP files."
+msgstr ""
 
-msgid "Associate web links to OrcaSlicer"
-msgstr "Открытие ссылок в OrcaSlicer"
+msgid "Associate web links to HimStudio"
+msgstr ""
 
 msgid "Developer"
 msgstr "Разработка"
@@ -14106,8 +14182,8 @@ msgstr "Полный рэмминг"
 msgid "Ramming line"
 msgstr "Линия рэмминга"
 
-msgid "Orca would re-calculate your flushing volumes everytime the filaments color changed or filaments changed. You could disable the auto-calculate in Orca Slicer > Preferences"
-msgstr "Значения будут пересчитываться при каждом изменении цвета или смене материала. Это можно отключить в настройках."
+msgid "HimStudio would re-calculate your flushing volumes everytime the filaments color changed or filaments changed. You could disable the auto-calculate in HimStudio > Preferences"
+msgstr ""
 
 msgid "Flushing volume (mm³) for each filament pair."
 msgstr "Объём прочистки остатков одного материала в сопле другим (мм³)."
@@ -35153,10 +35229,6 @@ msgid "How many thousand triangles the refinement may add to the model. The tria
 msgstr "Сколько тысяч треугольников уточнение может добавить к модели. Хуже всего вписывающийся треугольник всегда делится первым, поэтому даже израсходованный целиком бюджет потрачен там, где это заметнее всего. Увеличьте, если рельеф всё ещё выглядит грубым."
 
 # AI Translated
-msgid "Preparing..."
-msgstr "Подготовка..."
-
-# AI Translated
 msgid "Baking..."
 msgstr "Запекание..."
 
@@ -38387,3 +38459,68 @@ msgid ""
 msgstr ""
 "Предотвращение коробления материала\n"
 "Знаете ли вы, что при печати материалами, склонными к короблению, таких как ABS, повышение температуры подогреваемого стола может снизить эту вероятность?"
+
+#~ msgid "Orca Slicer is licensed under "
+#~ msgstr "Orca Slicer распространяется под лицензией "
+
+#~ msgid "Orca Slicer is based on PrusaSlicer and BambuStudio"
+#~ msgstr "Orca Slicer основан на PrusaSlicer и BambuStudio"
+
+# Не знаю, как тут лучше красиво сформулировать по-русски, может потом кто-то исправит (или я сам сюда вернусь). Текст почти лирический, попытался это передать.
+#~ msgid "Open-source slicing stands on a tradition of collaboration and attribution. Slic3r, created by Alessandro Ranellucci and the RepRap community, laid the foundation. PrusaSlicer by Prusa Research built on that work, Bambu Studio forked from PrusaSlicer, and SuperSlicer extended it with community-driven enhancements. Each project carried the work of its predecessors forward, crediting those who came before."
+#~ msgstr "Разработчики и сообщество OrcaSlicer придерживаются идей открытости, совместной работы и взаимоуважения. Основоположником стал Slic3r, созданный в 2011 году Alessandro Ranellucci и сообществом RepRap. Компания Prusa Research основала на нём PrusaSlicer, от которого позднее ответвились Bambu Studio и SuperSlicer, вобравший в себя множество улучшений от сообщества. Каждый из них продолжал дело своих предшественников, отдавая должное тем, кто нёс его сквозь время."
+
+#~ msgid "OrcaSlicer began in that same spirit, drawing from PrusaSlicer, BambuStudio, SuperSlicer, and CuraSlicer. But it has since grown far beyond its origins — introducing advanced calibration tools, precise wall and seam control and hundreds of other features."
+#~ msgstr "OrcaSlicer начинал свой путь с тем же замыслом, опираясь на PrusaSlicer, Bambu Studio, SuperSlicer и Cura. Но с тех пор проект развился далеко за пределы своих истоков, привнеся в сферу печати расширенные инструменты калибровок, обработки швов, поверхностей и сотни других функций."
+
+#~ msgid "Today, OrcaSlicer is the most widely used and actively developed open-source slicer in the 3D printing community. Many of its innovations have been adopted by other slicers, making it a driving force for the entire industry."
+#~ msgstr "В наши дни OrcaSlicer – самый прогрессивный и распространённый в сообществе слайсер с открытым исходным кодом. Благодаря множеству инноваций он становится основой других слайсеров и движущей силой всей индустрии 3D-печати."
+
+#~ msgid "Copyright(C) 2026 OrcaSlicer Pte Ltd All Rights Reserved"
+#~ msgstr "Copyright(C) 2026 OrcaSlicer Pte Ltd. Все права защищены"
+
+#, c-format, boost-format
+#~ msgid "Associate %s:// with OrcaSlicer so that Orca can open models from %s"
+#~ msgstr "Открывать ссылки %s:// в OrcaSlicer, чтобы программа могла открывать модели с %s"
+
+#~ msgid "Allow only one OrcaSlicer instance"
+#~ msgstr "Только один экземпляр программы"
+
+#~ msgid "If this is enabled, when starting OrcaSlicer and another instance of the same OrcaSlicer is already running, that instance will be reactivated instead."
+#~ msgstr "Если включено, разрешена работа только одного экземпляра той же самой версии программы."
+
+#~ msgid "If enabled, OrcaSlicer will re-slice automatically whenever slicing-related settings change."
+#~ msgstr "Автоматически запускать нарезку при внесении изменений в настройки через заданный промежуток времени."
+
+#~ msgid "Associate files to OrcaSlicer"
+#~ msgstr "Открытие файлов по умолчанию"
+
+#~ msgid "Associate 3MF files to OrcaSlicer"
+#~ msgstr "Открывать файлы 3MF в OrcaSlicer"
+
+#~ msgid "If enabled, this sets OrcaSlicer as the default application to open 3MF files."
+#~ msgstr "Назначить OrcaSlicer приложением по умолчанию для открытия файлов 3MF."
+
+#~ msgid "Associate DRC files to OrcaSlicer"
+#~ msgstr "Открывать файлы DRC в OrcaSlicer"
+
+#~ msgid "If enabled, sets OrcaSlicer as default application to open DRC files."
+#~ msgstr "Назначить OrcaSlicer приложением по умолчанию для открытия файлов DRC."
+
+#~ msgid "Associate STL files to OrcaSlicer"
+#~ msgstr "Открывать файлы STL в OrcaSlicer"
+
+#~ msgid "If enabled, this sets OrcaSlicer as the default application to open STL files."
+#~ msgstr "Назначить OrcaSlicer приложением по умолчанию для открытия файлов STL."
+
+#~ msgid "Associate STEP files to OrcaSlicer"
+#~ msgstr "Открывать файлы STEP в OrcaSlicer"
+
+#~ msgid "If enabled, this sets OrcaSlicer as the default application to open STEP files."
+#~ msgstr "Назначить OrcaSlicer приложением по умолчанию для открытия файлов STEP."
+
+#~ msgid "Associate web links to OrcaSlicer"
+#~ msgstr "Открытие ссылок в OrcaSlicer"
+
+#~ msgid "Orca would re-calculate your flushing volumes everytime the filaments color changed or filaments changed. You could disable the auto-calculate in Orca Slicer > Preferences"
+#~ msgstr "Значения будут пересчитываться при каждом изменении цвета или смене материала. Это можно отключить в настройках."

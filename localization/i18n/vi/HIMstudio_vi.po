@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Orca Slicer\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 14:21+0800\n"
+"POT-Creation-Date: 2026-12-08 17:03+0800\n"
 "PO-Revision-Date: 2025-10-02 17:43+0700\n"
 "Last-Translator: \n"
 "Language-Team: hainguyen.ts13@gmail.com\n"
@@ -2589,6 +2589,77 @@ msgstr "Đang lấy plugin…"
 msgid "Loading user presets…"
 msgstr "Đang tải cài đặt sẵn người dùng…"
 
+msgid "The latest version: "
+msgstr ""
+
+msgid "Current version: "
+msgstr ""
+
+msgid "New version found!"
+msgstr ""
+
+msgid "Check for update error: "
+msgstr ""
+
+msgid "New Version Check"
+msgstr ""
+
+msgid "HIM Profiles - Incompatible"
+msgstr ""
+
+#, c-format, boost-format
+msgid ""
+"A new HIM profiles package is available. Update now?\n"
+"\n"
+"%s ---> %s\n"
+"\n"
+msgstr ""
+
+msgid "Notes:\n"
+msgstr ""
+
+msgid "HIM Profiles Update Available"
+msgstr ""
+
+msgid "Check for HIM profiles update error: "
+msgstr ""
+
+msgid "HIM Profiles Update Check"
+msgstr ""
+
+msgid "HIM Profiles Update"
+msgstr ""
+
+# AI Translated
+msgid "Preparing..."
+msgstr "Đang chuẩn bị..."
+
+msgid "Downloading configuration package..."
+msgstr ""
+
+msgid "Verifying package integrity..."
+msgstr ""
+
+msgid "Extracting configuration package..."
+msgstr ""
+
+msgid "Installing configuration package..."
+msgstr ""
+
+#, c-format, boost-format
+msgid ""
+"HIM profiles have been updated to %s.\n"
+"\n"
+"Please restart the application to apply changes."
+msgstr ""
+
+msgid "HIM Profiles Updated"
+msgstr ""
+
+#, c-format, boost-format
+msgid "Update failed: %s"
+msgstr ""
+
 # AI Translated
 msgid "Retrieving printer information, please try again later."
 msgstr "Đang lấy thông tin máy in, vui lòng thử lại sau."
@@ -4752,14 +4823,14 @@ msgstr "Bản quyền"
 msgid "License"
 msgstr "Giấy phép"
 
-msgid "Orca Slicer is licensed under "
-msgstr "Orca Slicer được cấp phép theo "
+msgid "HIM Studio is licensed under "
+msgstr ""
 
 msgid "GNU Affero General Public License, version 3"
 msgstr "GNU Affero General Public License, phiên bản 3"
 
-msgid "Orca Slicer is based on PrusaSlicer and BambuStudio"
-msgstr "Orca Slicer dựa trên PrusaSlicer và BambuStudio"
+msgid "HIM Studio is based on OrcaSlicer"
+msgstr ""
 
 msgid "Libraries"
 msgstr "Thư viện"
@@ -4777,21 +4848,23 @@ msgstr "Giới thiệu %s"
 msgid "Build %s"
 msgstr "Bản dựng %s"
 
-# AI Translated
-msgid "Open-source slicing stands on a tradition of collaboration and attribution. Slic3r, created by Alessandro Ranellucci and the RepRap community, laid the foundation. PrusaSlicer by Prusa Research built on that work, Bambu Studio forked from PrusaSlicer, and SuperSlicer extended it with community-driven enhancements. Each project carried the work of its predecessors forward, crediting those who came before."
-msgstr "Phần mềm slice mã nguồn mở dựa trên truyền thống hợp tác và ghi nhận công lao. Slic3r, do Alessandro Ranellucci và cộng đồng RepRap tạo ra, đã đặt nền móng. PrusaSlicer của Prusa Research phát triển tiếp công trình đó, Bambu Studio tách nhánh từ PrusaSlicer, còn SuperSlicer mở rộng nó bằng các cải tiến do cộng đồng đóng góp. Mỗi dự án đều kế thừa và phát triển thành quả của những người đi trước, đồng thời ghi nhận công lao của họ."
+msgid "HIM-Studio is based on OrcaSlicer."
+msgstr ""
 
-# AI Translated
-msgid "OrcaSlicer began in that same spirit, drawing from PrusaSlicer, BambuStudio, SuperSlicer, and CuraSlicer. But it has since grown far beyond its origins — introducing advanced calibration tools, precise wall and seam control and hundreds of other features."
-msgstr "OrcaSlicer khởi đầu với cùng tinh thần đó, kế thừa từ PrusaSlicer, BambuStudio, SuperSlicer và CuraSlicer. Nhưng kể từ đó nó đã vươn xa hơn nhiều so với nguồn gốc của mình — mang đến các công cụ hiệu chỉnh nâng cao, khả năng kiểm soát wall và đường nối chính xác cùng hàng trăm tính năng khác."
+msgid "OrcaSlicer is based on BambuStudio, PrusaSlicer, and SuperSlicer."
+msgstr ""
 
-# AI Translated
-msgid "Today, OrcaSlicer is the most widely used and actively developed open-source slicer in the 3D printing community. Many of its innovations have been adopted by other slicers, making it a driving force for the entire industry."
-msgstr "Ngày nay, OrcaSlicer là phần mềm slice mã nguồn mở được sử dụng rộng rãi nhất và phát triển tích cực nhất trong cộng đồng in 3D. Nhiều đổi mới của nó đã được các phần mềm slice khác áp dụng, khiến nó trở thành động lực thúc đẩy cả ngành."
+msgid "BambuStudio is originally based on PrusaSlicer by PrusaResearch."
+msgstr ""
 
-# AI Translated
-msgid "Copyright(C) 2026 OrcaSlicer Pte Ltd All Rights Reserved"
-msgstr "Bản quyền (C) 2026 OrcaSlicer Pte Ltd. Bảo lưu mọi quyền."
+msgid "PrusaSlicer is originally based on Slic3r by Alessandro Ranellucci."
+msgstr ""
+
+msgid "Slic3r was created by Alessandro Ranellucci with the help of many other contributors."
+msgstr ""
+
+msgid "Copyright(C) 2026 HIM All Rights Reserved"
+msgstr ""
 
 # AI Translated
 msgid "Script plugin skipped."
@@ -11324,11 +11397,10 @@ msgstr "Tải lại thất bại"
 msgid "Associate %s://"
 msgstr "Liên kết %s://"
 
-# AI Translated
 #. TRN The first %s is a URL scheme, for example "prusaslicer"; the second is a website name.
 #, c-format, boost-format
-msgid "Associate %s:// with OrcaSlicer so that Orca can open models from %s"
-msgstr "Liên kết %s:// với OrcaSlicer để Orca có thể mở mô hình từ %s"
+msgid "Associate %s:// with HIM-Studio so that HIM-Studio can open models from %s"
+msgstr ""
 
 msgid "Current Association: "
 msgstr "Liên kết hiện tại: "
@@ -11368,14 +11440,14 @@ msgstr "Đặt trang được mở khi khởi động."
 msgid "Enable dark Mode"
 msgstr "Bật chế độ tối"
 
-msgid "Allow only one OrcaSlicer instance"
-msgstr "Chỉ cho phép một phiên bản OrcaSlicer"
+msgid "Allow only one HIM Studio instance"
+msgstr ""
 
 msgid "On OSX there is always only one instance of app running by default. However it is allowed to run multiple instances of same app from the command line. In such case this settings will allow only one instance."
 msgstr "Trên OSX luôn chỉ có một phiên bản ứng dụng chạy theo mặc định. Tuy nhiên có thể chạy nhiều phiên bản của cùng một ứng dụng từ dòng lệnh. Trong trường hợp đó cài đặt này sẽ chỉ cho phép một phiên bản."
 
-msgid "If this is enabled, when starting OrcaSlicer and another instance of the same OrcaSlicer is already running, that instance will be reactivated instead."
-msgstr "Nếu được bật, khi khởi động OrcaSlicer và một phiên bản khác của cùng OrcaSlicer đang chạy, phiên bản đó sẽ được kích hoạt lại thay thế."
+msgid "If this is enabled, when starting HIM-Studio and another instance of the same HIM-Studio is already running, that instance will be reactivated instead."
+msgstr ""
 
 msgid "Show splash screen"
 msgstr "Hiển thị màn hình khởi động"
@@ -11655,9 +11727,8 @@ msgstr "Nếu bật, một hộp thoại sẽ hỏi kích thước của hình n
 msgid "Auto slice after changes"
 msgstr "Tự động slice sau khi thay đổi"
 
-# AI Translated
-msgid "If enabled, OrcaSlicer will re-slice automatically whenever slicing-related settings change."
-msgstr "Nếu bật, OrcaSlicer sẽ tự động slice lại mỗi khi các cài đặt liên quan đến slice thay đổi."
+msgid "If enabled, HimStudio will re-slice automatically whenever slicing-related settings change."
+msgstr ""
 
 # AI Translated
 msgid "Delay in seconds before auto slicing starts, allowing multiple edits to be grouped. Use 0 to slice immediately."
@@ -12178,8 +12249,8 @@ msgstr "Chọn phiên bản plug-in mạng sẽ dùng"
 msgid "Associate"
 msgstr "Liên kết"
 
-msgid "Associate files to OrcaSlicer"
-msgstr "Liên kết file với OrcaSlicer"
+msgid "Associate files to HimStudio"
+msgstr ""
 
 # AI Translated
 msgid "File associations for the Microsoft Store version are managed by Windows Settings."
@@ -12189,34 +12260,32 @@ msgstr "Liên kết file cho phiên bản Microsoft Store được quản lý b�
 msgid "Open Windows Default Apps Settings"
 msgstr "Mở Cài đặt ứng dụng mặc định của Windows"
 
-msgid "Associate 3MF files to OrcaSlicer"
-msgstr "Liên kết file 3MF với OrcaSlicer"
+msgid "Associate 3MF files to HimStudio"
+msgstr ""
 
-msgid "If enabled, this sets OrcaSlicer as the default application to open 3MF files."
-msgstr "Nếu được bật, đặt OrcaSlicer làm ứng dụng mặc định để mở file 3MF."
+msgid "If enabled, this sets HimStudio as the default application to open 3MF files."
+msgstr ""
 
-# AI Translated
-msgid "Associate DRC files to OrcaSlicer"
-msgstr "Liên kết file DRC với OrcaSlicer"
+msgid "Associate DRC files to HimStudio"
+msgstr ""
 
-# AI Translated
-msgid "If enabled, sets OrcaSlicer as default application to open DRC files."
-msgstr "Nếu bật, đặt OrcaSlicer làm ứng dụng mặc định để mở file DRC."
+msgid "If enabled, sets HimStudio as default application to open DRC files."
+msgstr ""
 
-msgid "Associate STL files to OrcaSlicer"
-msgstr "Liên kết file STL với OrcaSlicer"
+msgid "Associate STL files to HimStudio"
+msgstr ""
 
-msgid "If enabled, this sets OrcaSlicer as the default application to open STL files."
-msgstr "Nếu được bật, đặt OrcaSlicer làm ứng dụng mặc định để mở file STL."
+msgid "If enabled, this sets HimStudio as the default application to open STL files."
+msgstr ""
 
-msgid "Associate STEP files to OrcaSlicer"
-msgstr "Liên kết file STEP với OrcaSlicer"
+msgid "Associate STEP files to HimStudio"
+msgstr ""
 
-msgid "If enabled, this sets OrcaSlicer as the default application to open STEP files."
-msgstr "Nếu được bật, đặt OrcaSlicer làm ứng dụng mặc định để mở file STEP."
+msgid "If enabled, this sets HimStudio as the default application to open STEP files."
+msgstr ""
 
-msgid "Associate web links to OrcaSlicer"
-msgstr "Liên kết liên kết web với OrcaSlicer"
+msgid "Associate web links to HimStudio"
+msgstr ""
 
 # AI Translated
 msgid "Developer"
@@ -15166,9 +15235,8 @@ msgstr "Tổng ramming"
 msgid "Ramming line"
 msgstr "Đường ramming"
 
-# AI Translated
-msgid "Orca would re-calculate your flushing volumes everytime the filaments color changed or filaments changed. You could disable the auto-calculate in Orca Slicer > Preferences"
-msgstr "Orca sẽ tính lại thể tích xả mỗi khi màu filament hoặc filament thay đổi. Bạn có thể tắt tính năng tự động tính trong Orca Slicer > Tùy chọn"
+msgid "HimStudio would re-calculate your flushing volumes everytime the filaments color changed or filaments changed. You could disable the auto-calculate in HimStudio > Preferences"
+msgstr ""
 
 msgid "Flushing volume (mm³) for each filament pair."
 msgstr "Khối lượng xả (mm³) cho mỗi cặp filament."
@@ -36585,10 +36653,6 @@ msgid "How many thousand triangles the refinement may add to the model. The tria
 msgstr "Số nghìn tam giác mà quá trình tinh chỉnh được phép thêm vào mô hình. Tam giác khớp kém nhất luôn được chia trước, nên kể cả khi dùng hết hạn mức thì cũng đã dùng ở nơi dễ thấy nhất. Tăng nếu phần nổi vẫn trông thô."
 
 # AI Translated
-msgid "Preparing..."
-msgstr "Đang chuẩn bị..."
-
-# AI Translated
 msgid "Baking..."
 msgstr "Đang nướng..."
 
@@ -39782,3 +39846,76 @@ msgid ""
 msgstr ""
 "Tránh cong vênh\n"
 "Bạn có biết rằng khi in vật liệu dễ cong vênh như ABS, tăng nhiệt độ bàn nóng một cách thích hợp có thể giảm xác suất cong vênh không?"
+
+#~ msgid "Orca Slicer is licensed under "
+#~ msgstr "Orca Slicer được cấp phép theo "
+
+#~ msgid "Orca Slicer is based on PrusaSlicer and BambuStudio"
+#~ msgstr "Orca Slicer dựa trên PrusaSlicer và BambuStudio"
+
+# AI Translated
+#~ msgid "Open-source slicing stands on a tradition of collaboration and attribution. Slic3r, created by Alessandro Ranellucci and the RepRap community, laid the foundation. PrusaSlicer by Prusa Research built on that work, Bambu Studio forked from PrusaSlicer, and SuperSlicer extended it with community-driven enhancements. Each project carried the work of its predecessors forward, crediting those who came before."
+#~ msgstr "Phần mềm slice mã nguồn mở dựa trên truyền thống hợp tác và ghi nhận công lao. Slic3r, do Alessandro Ranellucci và cộng đồng RepRap tạo ra, đã đặt nền móng. PrusaSlicer của Prusa Research phát triển tiếp công trình đó, Bambu Studio tách nhánh từ PrusaSlicer, còn SuperSlicer mở rộng nó bằng các cải tiến do cộng đồng đóng góp. Mỗi dự án đều kế thừa và phát triển thành quả của những người đi trước, đồng thời ghi nhận công lao của họ."
+
+# AI Translated
+#~ msgid "OrcaSlicer began in that same spirit, drawing from PrusaSlicer, BambuStudio, SuperSlicer, and CuraSlicer. But it has since grown far beyond its origins — introducing advanced calibration tools, precise wall and seam control and hundreds of other features."
+#~ msgstr "OrcaSlicer khởi đầu với cùng tinh thần đó, kế thừa từ PrusaSlicer, BambuStudio, SuperSlicer và CuraSlicer. Nhưng kể từ đó nó đã vươn xa hơn nhiều so với nguồn gốc của mình — mang đến các công cụ hiệu chỉnh nâng cao, khả năng kiểm soát wall và đường nối chính xác cùng hàng trăm tính năng khác."
+
+# AI Translated
+#~ msgid "Today, OrcaSlicer is the most widely used and actively developed open-source slicer in the 3D printing community. Many of its innovations have been adopted by other slicers, making it a driving force for the entire industry."
+#~ msgstr "Ngày nay, OrcaSlicer là phần mềm slice mã nguồn mở được sử dụng rộng rãi nhất và phát triển tích cực nhất trong cộng đồng in 3D. Nhiều đổi mới của nó đã được các phần mềm slice khác áp dụng, khiến nó trở thành động lực thúc đẩy cả ngành."
+
+# AI Translated
+#~ msgid "Copyright(C) 2026 OrcaSlicer Pte Ltd All Rights Reserved"
+#~ msgstr "Bản quyền (C) 2026 OrcaSlicer Pte Ltd. Bảo lưu mọi quyền."
+
+# AI Translated
+#, c-format, boost-format
+#~ msgid "Associate %s:// with OrcaSlicer so that Orca can open models from %s"
+#~ msgstr "Liên kết %s:// với OrcaSlicer để Orca có thể mở mô hình từ %s"
+
+#~ msgid "Allow only one OrcaSlicer instance"
+#~ msgstr "Chỉ cho phép một phiên bản OrcaSlicer"
+
+#~ msgid "If this is enabled, when starting OrcaSlicer and another instance of the same OrcaSlicer is already running, that instance will be reactivated instead."
+#~ msgstr "Nếu được bật, khi khởi động OrcaSlicer và một phiên bản khác của cùng OrcaSlicer đang chạy, phiên bản đó sẽ được kích hoạt lại thay thế."
+
+# AI Translated
+#~ msgid "If enabled, OrcaSlicer will re-slice automatically whenever slicing-related settings change."
+#~ msgstr "Nếu bật, OrcaSlicer sẽ tự động slice lại mỗi khi các cài đặt liên quan đến slice thay đổi."
+
+#~ msgid "Associate files to OrcaSlicer"
+#~ msgstr "Liên kết file với OrcaSlicer"
+
+#~ msgid "Associate 3MF files to OrcaSlicer"
+#~ msgstr "Liên kết file 3MF với OrcaSlicer"
+
+#~ msgid "If enabled, this sets OrcaSlicer as the default application to open 3MF files."
+#~ msgstr "Nếu được bật, đặt OrcaSlicer làm ứng dụng mặc định để mở file 3MF."
+
+# AI Translated
+#~ msgid "Associate DRC files to OrcaSlicer"
+#~ msgstr "Liên kết file DRC với OrcaSlicer"
+
+# AI Translated
+#~ msgid "If enabled, sets OrcaSlicer as default application to open DRC files."
+#~ msgstr "Nếu bật, đặt OrcaSlicer làm ứng dụng mặc định để mở file DRC."
+
+#~ msgid "Associate STL files to OrcaSlicer"
+#~ msgstr "Liên kết file STL với OrcaSlicer"
+
+#~ msgid "If enabled, this sets OrcaSlicer as the default application to open STL files."
+#~ msgstr "Nếu được bật, đặt OrcaSlicer làm ứng dụng mặc định để mở file STL."
+
+#~ msgid "Associate STEP files to OrcaSlicer"
+#~ msgstr "Liên kết file STEP với OrcaSlicer"
+
+#~ msgid "If enabled, this sets OrcaSlicer as the default application to open STEP files."
+#~ msgstr "Nếu được bật, đặt OrcaSlicer làm ứng dụng mặc định để mở file STEP."
+
+#~ msgid "Associate web links to OrcaSlicer"
+#~ msgstr "Liên kết liên kết web với OrcaSlicer"
+
+# AI Translated
+#~ msgid "Orca would re-calculate your flushing volumes everytime the filaments color changed or filaments changed. You could disable the auto-calculate in Orca Slicer > Preferences"
+#~ msgstr "Orca sẽ tính lại thể tích xả mỗi khi màu filament hoặc filament thay đổi. Bạn có thể tắt tính năng tự động tính trong Orca Slicer > Tùy chọn"

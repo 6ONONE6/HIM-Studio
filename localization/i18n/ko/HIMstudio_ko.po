@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Orca Slicer\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 14:21+0800\n"
+"POT-Creation-Date: 2026-12-08 17:03+0800\n"
 "PO-Revision-Date: 2025-06-02 17:12+0900\n"
 "Last-Translator: crwusiz <crwusiz@gmail.com>\n"
 "Language-Team: \n"
@@ -2511,6 +2511,77 @@ msgstr "플러그인 가져오는 중…"
 msgid "Loading user presets…"
 msgstr "사용자 사전 설정 로드 중…"
 
+msgid "The latest version: "
+msgstr ""
+
+msgid "Current version: "
+msgstr ""
+
+msgid "New version found!"
+msgstr ""
+
+msgid "Check for update error: "
+msgstr ""
+
+msgid "New Version Check"
+msgstr ""
+
+msgid "HIM Profiles - Incompatible"
+msgstr ""
+
+#, c-format, boost-format
+msgid ""
+"A new HIM profiles package is available. Update now?\n"
+"\n"
+"%s ---> %s\n"
+"\n"
+msgstr ""
+
+msgid "Notes:\n"
+msgstr ""
+
+msgid "HIM Profiles Update Available"
+msgstr ""
+
+msgid "Check for HIM profiles update error: "
+msgstr ""
+
+msgid "HIM Profiles Update Check"
+msgstr ""
+
+msgid "HIM Profiles Update"
+msgstr ""
+
+# AI Translated
+msgid "Preparing..."
+msgstr "준비 중..."
+
+msgid "Downloading configuration package..."
+msgstr ""
+
+msgid "Verifying package integrity..."
+msgstr ""
+
+msgid "Extracting configuration package..."
+msgstr ""
+
+msgid "Installing configuration package..."
+msgstr ""
+
+#, c-format, boost-format
+msgid ""
+"HIM profiles have been updated to %s.\n"
+"\n"
+"Please restart the application to apply changes."
+msgstr ""
+
+msgid "HIM Profiles Updated"
+msgstr ""
+
+#, c-format, boost-format
+msgid "Update failed: %s"
+msgstr ""
+
 msgid "Retrieving printer information, please try again later."
 msgstr "프린터 정보를 가져오는 중입니다. 나중에 다시 시도하세요."
 
@@ -4580,14 +4651,14 @@ msgstr "저작권"
 msgid "License"
 msgstr "라이센스"
 
-msgid "Orca Slicer is licensed under "
-msgstr "Orca Slicer의 라이선스는 다음과 같습니다 "
+msgid "HIM Studio is licensed under "
+msgstr ""
 
 msgid "GNU Affero General Public License, version 3"
 msgstr "GNU Affero 일반 공용 라이선스, 버전 3"
 
-msgid "Orca Slicer is based on PrusaSlicer and BambuStudio"
-msgstr "Orca Slicer는 PrusaSlicer와 BambuStudio를 기반으로 합니다"
+msgid "HIM Studio is based on OrcaSlicer"
+msgstr ""
 
 msgid "Libraries"
 msgstr "라이브러리"
@@ -4605,21 +4676,23 @@ msgstr "%s 정보"
 msgid "Build %s"
 msgstr "빌드 %s"
 
-# AI Translated
-msgid "Open-source slicing stands on a tradition of collaboration and attribution. Slic3r, created by Alessandro Ranellucci and the RepRap community, laid the foundation. PrusaSlicer by Prusa Research built on that work, Bambu Studio forked from PrusaSlicer, and SuperSlicer extended it with community-driven enhancements. Each project carried the work of its predecessors forward, crediting those who came before."
-msgstr "오픈 소스 슬라이싱은 협업과 출처 표기의 전통 위에 서 있습니다. Alessandro Ranellucci와 RepRap 커뮤니티가 만든 Slic3r가 그 토대를 마련했습니다. Prusa Research의 PrusaSlicer는 그 성과를 발전시켰고, Bambu Studio는 PrusaSlicer에서 분기했으며, SuperSlicer는 커뮤니티 주도의 개선 사항으로 이를 확장했습니다. 각 프로젝트는 앞선 프로젝트의 성과를 이어받으며 선행자들의 공로를 인정해 왔습니다."
+msgid "HIM-Studio is based on OrcaSlicer."
+msgstr ""
 
-# AI Translated
-msgid "OrcaSlicer began in that same spirit, drawing from PrusaSlicer, BambuStudio, SuperSlicer, and CuraSlicer. But it has since grown far beyond its origins — introducing advanced calibration tools, precise wall and seam control and hundreds of other features."
-msgstr "OrcaSlicer도 같은 정신으로 시작하여 PrusaSlicer, BambuStudio, SuperSlicer, CuraSlicer에서 많은 것을 받아들였습니다. 그러나 이후 고급 교정 도구, 정밀한 벽 및 재봉선 제어를 비롯한 수백 가지 기능을 도입하며 그 출발점을 훨씬 뛰어넘어 성장했습니다."
+msgid "OrcaSlicer is based on BambuStudio, PrusaSlicer, and SuperSlicer."
+msgstr ""
 
-# AI Translated
-msgid "Today, OrcaSlicer is the most widely used and actively developed open-source slicer in the 3D printing community. Many of its innovations have been adopted by other slicers, making it a driving force for the entire industry."
-msgstr "오늘날 OrcaSlicer는 3D 프린팅 커뮤니티에서 가장 널리 사용되고 가장 활발하게 개발되는 오픈 소스 슬라이서입니다. 그 혁신 가운데 다수가 다른 슬라이서에도 채택되어 업계 전체를 이끄는 원동력이 되고 있습니다."
+msgid "BambuStudio is originally based on PrusaSlicer by PrusaResearch."
+msgstr ""
 
-# AI Translated
-msgid "Copyright(C) 2026 OrcaSlicer Pte Ltd All Rights Reserved"
-msgstr "Copyright(C) 2026 OrcaSlicer Pte Ltd 모든 권리 보유"
+msgid "PrusaSlicer is originally based on Slic3r by Alessandro Ranellucci."
+msgstr ""
+
+msgid "Slic3r was created by Alessandro Ranellucci with the help of many other contributors."
+msgstr ""
+
+msgid "Copyright(C) 2026 HIM All Rights Reserved"
+msgstr ""
 
 # AI Translated
 msgid "Script plugin skipped."
@@ -10944,11 +11017,10 @@ msgstr "다시 로드 실패"
 msgid "Associate %s://"
 msgstr "%s:// 연결"
 
-# AI Translated
 #. TRN The first %s is a URL scheme, for example "prusaslicer"; the second is a website name.
 #, c-format, boost-format
-msgid "Associate %s:// with OrcaSlicer so that Orca can open models from %s"
-msgstr "%s://을(를) OrcaSlicer와 연결하여 Orca가 %s의 모델을 열 수 있게 합니다"
+msgid "Associate %s:// with HIM-Studio so that HIM-Studio can open models from %s"
+msgstr ""
 
 msgid "Current Association: "
 msgstr "현재 연결: "
@@ -10986,14 +11058,14 @@ msgstr "시작 시 열리는 페이지를 설정합니다."
 msgid "Enable dark Mode"
 msgstr "다크 모드 사용"
 
-msgid "Allow only one OrcaSlicer instance"
-msgstr "OrcaSlicer 인스턴스를 하나만 허용"
+msgid "Allow only one HIM Studio instance"
+msgstr ""
 
 msgid "On OSX there is always only one instance of app running by default. However it is allowed to run multiple instances of same app from the command line. In such case this settings will allow only one instance."
 msgstr "OSX에서는 기본적으로 항상 하나의 앱 인스턴스만 실행됩니다. 그러나 명령줄에서 동일한 앱의 여러 인스턴스를 실행할 수 있습니다. 그러한 경우 이 설정은 하나의 인스턴스만 허용합니다."
 
-msgid "If this is enabled, when starting OrcaSlicer and another instance of the same OrcaSlicer is already running, that instance will be reactivated instead."
-msgstr "이 기능을 활성화하면 OrcaSlicer를 시작하고 동일한 OrcaSlicer의 다른 인스턴스가 이미 실행 중일 때 해당 인스턴스가 대신 다시 활성화됩니다."
+msgid "If this is enabled, when starting HIM-Studio and another instance of the same HIM-Studio is already running, that instance will be reactivated instead."
+msgstr ""
 
 msgid "Show splash screen"
 msgstr "시작 화면 표시"
@@ -11272,9 +11344,8 @@ msgstr "활성화하면 기본 모델을 추가하기 전에 대화 상자에서
 msgid "Auto slice after changes"
 msgstr "변경 후 자동 슬라이스"
 
-# AI Translated
-msgid "If enabled, OrcaSlicer will re-slice automatically whenever slicing-related settings change."
-msgstr "활성화하면 슬라이싱 관련 설정이 변경될 때마다 OrcaSlicer가 자동으로 다시 슬라이스합니다."
+msgid "If enabled, HimStudio will re-slice automatically whenever slicing-related settings change."
+msgstr ""
 
 # AI Translated
 msgid "Delay in seconds before auto slicing starts, allowing multiple edits to be grouped. Use 0 to slice immediately."
@@ -11793,8 +11864,8 @@ msgstr "사용할 네트워크 플러그인 버전을 선택합니다"
 msgid "Associate"
 msgstr "링크"
 
-msgid "Associate files to OrcaSlicer"
-msgstr "파일을 OrcaSlicer에 연결"
+msgid "Associate files to HimStudio"
+msgstr ""
 
 # AI Translated
 msgid "File associations for the Microsoft Store version are managed by Windows Settings."
@@ -11804,34 +11875,32 @@ msgstr "Microsoft Store 버전의 파일 연결은 Windows 설정에서 관리�
 msgid "Open Windows Default Apps Settings"
 msgstr "Windows 기본 앱 설정 열기"
 
-msgid "Associate 3MF files to OrcaSlicer"
-msgstr ".3mf 파일을 OrcaSlicer에 연결"
+msgid "Associate 3MF files to HimStudio"
+msgstr ""
 
-msgid "If enabled, this sets OrcaSlicer as the default application to open 3MF files."
-msgstr "활성화된 경우 OrcaSlicer를 기본 응용 프로그램으로 설정하여 .3mf 파일을 엽니다"
+msgid "If enabled, this sets HimStudio as the default application to open 3MF files."
+msgstr ""
 
-# AI Translated
-msgid "Associate DRC files to OrcaSlicer"
-msgstr "DRC 파일을 OrcaSlicer에 연결"
+msgid "Associate DRC files to HimStudio"
+msgstr ""
 
-# AI Translated
-msgid "If enabled, sets OrcaSlicer as default application to open DRC files."
-msgstr "활성화하면 DRC 파일을 여는 기본 애플리케이션으로 OrcaSlicer가 설정됩니다."
+msgid "If enabled, sets HimStudio as default application to open DRC files."
+msgstr ""
 
-msgid "Associate STL files to OrcaSlicer"
-msgstr ".stl 파일을 OrcaSlicer에 연결"
+msgid "Associate STL files to HimStudio"
+msgstr ""
 
-msgid "If enabled, this sets OrcaSlicer as the default application to open STL files."
-msgstr "활성화된 경우 OrcaSlicer를 기본 응용 프로그램으로 설정하여 .stl 파일을 엽니다"
+msgid "If enabled, this sets HimStudio as the default application to open STL files."
+msgstr ""
 
-msgid "Associate STEP files to OrcaSlicer"
-msgstr ".step/.stp 파일을 OrcaSlicer에 연결"
+msgid "Associate STEP files to HimStudio"
+msgstr ""
 
-msgid "If enabled, this sets OrcaSlicer as the default application to open STEP files."
-msgstr "활성화된 경우 OrcaSlicer를 기본 응용 프로그램으로 설정하여 .step 파일을 엽니다"
+msgid "If enabled, this sets HimStudio as the default application to open STEP files."
+msgstr ""
 
-msgid "Associate web links to OrcaSlicer"
-msgstr "OrcaSlicer에 웹 링크 연결"
+msgid "Associate web links to HimStudio"
+msgstr ""
 
 # AI Translated
 msgid "Developer"
@@ -14719,9 +14788,8 @@ msgstr "전체 채워넣기"
 msgid "Ramming line"
 msgstr "채워넣기 선"
 
-# AI Translated
-msgid "Orca would re-calculate your flushing volumes everytime the filaments color changed or filaments changed. You could disable the auto-calculate in Orca Slicer > Preferences"
-msgstr "Orca는 필라멘트 색상이 바뀌거나 필라멘트가 변경될 때마다 플러시 볼륨을 다시 계산합니다. Orca Slicer > 기본 설정에서 자동 계산을 비활성화할 수 있습니다"
+msgid "HimStudio would re-calculate your flushing volumes everytime the filaments color changed or filaments changed. You could disable the auto-calculate in HimStudio > Preferences"
+msgstr ""
 
 # AI Translated
 msgid "Flushing volume (mm³) for each filament pair."
@@ -36140,10 +36208,6 @@ msgid "How many thousand triangles the refinement may add to the model. The tria
 msgstr "세분화로 모델에 추가할 수 있는 삼각형 수(천 개 단위)입니다. 가장 맞지 않는 삼각형부터 항상 먼저 분할하므로, 예산을 모두 쓰더라도 가장 눈에 띄는 곳에 쓰입니다. 요철이 여전히 거칠어 보이면 높이십시오."
 
 # AI Translated
-msgid "Preparing..."
-msgstr "준비 중..."
-
-# AI Translated
 msgid "Baking..."
 msgstr "굽는 중..."
 
@@ -39335,3 +39399,76 @@ msgid ""
 msgstr ""
 "뒤틀림 방지\n"
 "ABS와 같이 뒤틀림이 발생하기 쉬운 소재를 출력할 때, 히트베드 온도를 적절하게 높이면 뒤틀림 가능성을 줄일 수 있다는 사실을 알고 계셨나요?"
+
+#~ msgid "Orca Slicer is licensed under "
+#~ msgstr "Orca Slicer의 라이선스는 다음과 같습니다 "
+
+#~ msgid "Orca Slicer is based on PrusaSlicer and BambuStudio"
+#~ msgstr "Orca Slicer는 PrusaSlicer와 BambuStudio를 기반으로 합니다"
+
+# AI Translated
+#~ msgid "Open-source slicing stands on a tradition of collaboration and attribution. Slic3r, created by Alessandro Ranellucci and the RepRap community, laid the foundation. PrusaSlicer by Prusa Research built on that work, Bambu Studio forked from PrusaSlicer, and SuperSlicer extended it with community-driven enhancements. Each project carried the work of its predecessors forward, crediting those who came before."
+#~ msgstr "오픈 소스 슬라이싱은 협업과 출처 표기의 전통 위에 서 있습니다. Alessandro Ranellucci와 RepRap 커뮤니티가 만든 Slic3r가 그 토대를 마련했습니다. Prusa Research의 PrusaSlicer는 그 성과를 발전시켰고, Bambu Studio는 PrusaSlicer에서 분기했으며, SuperSlicer는 커뮤니티 주도의 개선 사항으로 이를 확장했습니다. 각 프로젝트는 앞선 프로젝트의 성과를 이어받으며 선행자들의 공로를 인정해 왔습니다."
+
+# AI Translated
+#~ msgid "OrcaSlicer began in that same spirit, drawing from PrusaSlicer, BambuStudio, SuperSlicer, and CuraSlicer. But it has since grown far beyond its origins — introducing advanced calibration tools, precise wall and seam control and hundreds of other features."
+#~ msgstr "OrcaSlicer도 같은 정신으로 시작하여 PrusaSlicer, BambuStudio, SuperSlicer, CuraSlicer에서 많은 것을 받아들였습니다. 그러나 이후 고급 교정 도구, 정밀한 벽 및 재봉선 제어를 비롯한 수백 가지 기능을 도입하며 그 출발점을 훨씬 뛰어넘어 성장했습니다."
+
+# AI Translated
+#~ msgid "Today, OrcaSlicer is the most widely used and actively developed open-source slicer in the 3D printing community. Many of its innovations have been adopted by other slicers, making it a driving force for the entire industry."
+#~ msgstr "오늘날 OrcaSlicer는 3D 프린팅 커뮤니티에서 가장 널리 사용되고 가장 활발하게 개발되는 오픈 소스 슬라이서입니다. 그 혁신 가운데 다수가 다른 슬라이서에도 채택되어 업계 전체를 이끄는 원동력이 되고 있습니다."
+
+# AI Translated
+#~ msgid "Copyright(C) 2026 OrcaSlicer Pte Ltd All Rights Reserved"
+#~ msgstr "Copyright(C) 2026 OrcaSlicer Pte Ltd 모든 권리 보유"
+
+# AI Translated
+#, c-format, boost-format
+#~ msgid "Associate %s:// with OrcaSlicer so that Orca can open models from %s"
+#~ msgstr "%s://을(를) OrcaSlicer와 연결하여 Orca가 %s의 모델을 열 수 있게 합니다"
+
+#~ msgid "Allow only one OrcaSlicer instance"
+#~ msgstr "OrcaSlicer 인스턴스를 하나만 허용"
+
+#~ msgid "If this is enabled, when starting OrcaSlicer and another instance of the same OrcaSlicer is already running, that instance will be reactivated instead."
+#~ msgstr "이 기능을 활성화하면 OrcaSlicer를 시작하고 동일한 OrcaSlicer의 다른 인스턴스가 이미 실행 중일 때 해당 인스턴스가 대신 다시 활성화됩니다."
+
+# AI Translated
+#~ msgid "If enabled, OrcaSlicer will re-slice automatically whenever slicing-related settings change."
+#~ msgstr "활성화하면 슬라이싱 관련 설정이 변경될 때마다 OrcaSlicer가 자동으로 다시 슬라이스합니다."
+
+#~ msgid "Associate files to OrcaSlicer"
+#~ msgstr "파일을 OrcaSlicer에 연결"
+
+#~ msgid "Associate 3MF files to OrcaSlicer"
+#~ msgstr ".3mf 파일을 OrcaSlicer에 연결"
+
+#~ msgid "If enabled, this sets OrcaSlicer as the default application to open 3MF files."
+#~ msgstr "활성화된 경우 OrcaSlicer를 기본 응용 프로그램으로 설정하여 .3mf 파일을 엽니다"
+
+# AI Translated
+#~ msgid "Associate DRC files to OrcaSlicer"
+#~ msgstr "DRC 파일을 OrcaSlicer에 연결"
+
+# AI Translated
+#~ msgid "If enabled, sets OrcaSlicer as default application to open DRC files."
+#~ msgstr "활성화하면 DRC 파일을 여는 기본 애플리케이션으로 OrcaSlicer가 설정됩니다."
+
+#~ msgid "Associate STL files to OrcaSlicer"
+#~ msgstr ".stl 파일을 OrcaSlicer에 연결"
+
+#~ msgid "If enabled, this sets OrcaSlicer as the default application to open STL files."
+#~ msgstr "활성화된 경우 OrcaSlicer를 기본 응용 프로그램으로 설정하여 .stl 파일을 엽니다"
+
+#~ msgid "Associate STEP files to OrcaSlicer"
+#~ msgstr ".step/.stp 파일을 OrcaSlicer에 연결"
+
+#~ msgid "If enabled, this sets OrcaSlicer as the default application to open STEP files."
+#~ msgstr "활성화된 경우 OrcaSlicer를 기본 응용 프로그램으로 설정하여 .step 파일을 엽니다"
+
+#~ msgid "Associate web links to OrcaSlicer"
+#~ msgstr "OrcaSlicer에 웹 링크 연결"
+
+# AI Translated
+#~ msgid "Orca would re-calculate your flushing volumes everytime the filaments color changed or filaments changed. You could disable the auto-calculate in Orca Slicer > Preferences"
+#~ msgstr "Orca는 필라멘트 색상이 바뀌거나 필라멘트가 변경될 때마다 플러시 볼륨을 다시 계산합니다. Orca Slicer > 기본 설정에서 자동 계산을 비활성화할 수 있습니다"
