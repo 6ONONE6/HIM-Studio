@@ -33,6 +33,7 @@
 #include <sstream>
 
 #include "PresetBundle.hpp"
+#include "SystemVendors.hpp"
 #include "PrinterBedAssets.hpp"
 
 #include "Config.hpp"
@@ -2173,7 +2174,7 @@ bool PresetBundle::apply_vendor_config(
     // Find vendors that need installation
     std::vector<std::string> install_bundles;
     for (const auto &it : new_vendors) {
-        if (it.second.size() > 0) {
+        if (is_supported_system_vendor(it.first) && !it.second.empty()) {
             if (!is_vendor_installed(it.first)) {
                 install_bundles.emplace_back(it.first);
             }
@@ -3890,8 +3891,12 @@ static inline std::string remove_ini_suffix(const std::string &name)
 void PresetBundle::load_installed_printers(const AppConfig &config)
 {
 	this->update_system_maps();
-    for (auto &preset : printers)
-        preset.set_visible_from_appconfig(config);
+    for (auto &preset : printers) {
+        if (preset.is_system && preset.vendor && !is_supported_system_vendor(preset.vendor->id))
+            preset.is_visible = false;
+        else
+            preset.set_visible_from_appconfig(config);
+    }
 }
 
 const std::string& PresetBundle::get_preset_name_by_alias( const Preset::Type& preset_type, const std::string& alias) const

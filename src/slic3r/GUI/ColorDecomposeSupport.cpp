@@ -160,7 +160,7 @@ DecomposeOfficialComponent lookup_decompose_official_component(
     if (base_color == DecomposeBaseColor::Blue && basic_type == kDecomposePetgBasicType)
         candidate_names.emplace_back("Reflex Blue");
 
-    std::ifstream ifs(resources_dir() + "/profiles/BBL/filament/filaments_color_codes.json");
+    std::ifstream ifs(resources_dir() + "/data/filaments_color_codes.json");
     if (!ifs)
         return result;
 

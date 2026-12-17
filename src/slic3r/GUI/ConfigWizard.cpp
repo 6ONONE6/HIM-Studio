@@ -66,6 +66,7 @@
 #endif // _MSW_DARK_MODE
 
 #include "libslic3r/Utils.hpp"
+#include "libslic3r/SystemVendors.hpp"
 #include "libslic3r/Config.hpp"
 #include "libslic3r/libslic3r.h"
 #include "libslic3r/Model.hpp"
@@ -173,7 +174,7 @@ BundleMap BundleMap::load()
     for (auto dir : { &vendor_dir, &rsrc_vendor_dir }) {
         for (const std::string &id : vendor_names_in(*dir)) {
             // Don't load this bundle if we've already loaded it.
-            if (res.find(id) != res.end()) { continue; }
+            if (!is_supported_system_vendor(id) || res.find(id) != res.end()) { continue; }
 
             Bundle bundle;
             if (bundle.load(*dir, id, is_in_resources))

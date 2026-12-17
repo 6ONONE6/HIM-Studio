@@ -35,6 +35,7 @@
 #include "libslic3r/Config.hpp"
 #include "libslic3r/Preset.hpp"
 #include "libslic3r/PresetBundle.hpp"
+#include "libslic3r/SystemVendors.hpp"
 #include "libslic3r/PresetCacheFormat.hpp"
 #include "slic3r/GUI/GUI_App.hpp"
 #include <nlohmann/json.hpp>
@@ -432,6 +433,7 @@ void GuideFrame::init_guide_paths()
         for (const auto& entry : boost::filesystem::directory_iterator(vendor_dir)) {
             if (!boost::filesystem::is_directory(entry) &&
                 boost::iequals(entry.path().extension().string(), ".json") &&
+                is_supported_system_vendor(entry.path().stem().string()) &&
                 !boost::iequals(entry.path().stem().string(), PresetBundle::ORCA_FILAMENT_LIBRARY)) {
                 orca_bundle_rsrc = false;
                 break;
@@ -1506,7 +1508,7 @@ bool GuideFrame::BuildProfileJson(const PresetBundle& bundle, bool require_all_r
             // OrcaFilamentLibrary+Custom). Fall back so the slow path reads both dirs.
             try {
                 for (const std::string& name : vendor_names_in(rsrc_vendor_dir)) {
-                    if (bundle.vendors.find(name) == bundle.vendors.end()) {
+                    if (is_supported_system_vendor(name) && bundle.vendors.find(name) == bundle.vendors.end()) {
                         BOOST_LOG_TRIVIAL(info) << "GuideFrame: vendor '" << name
                             << "' in resources but not in preset_bundle — falling back to JSON loading";
                         reset_profile_json();
@@ -1534,6 +1536,10 @@ bool GuideFrame::BuildProfileDataFromPresetBundle()
     PresetBundle* pb = wxGetApp().preset_bundle;
     if (!pb || pb->vendors.empty())
         return false;
+    // Rebuild from supported bundles when the live bundle also holds legacy parents.
+    for (const auto& vendor : pb->vendors)
+        if (!is_supported_system_vendor(vendor.first))
+            return false;
     return BuildProfileJson(*pb, /*require_all_resource_vendors=*/true);
 }
 
@@ -1549,7 +1555,8 @@ bool GuideFrame::BuildProfileDataFromVendors()
             boost::system::error_code ec;
             if (boost::filesystem::exists(dir, ec))
                 for (const std::string& name : vendor_names_in(dir))
-                    vendor_sources.emplace(name, dir);   // first dir wins
+                    if (is_supported_system_vendor(name))
+                        vendor_sources.emplace(name, dir);   // first dir wins
         }
 
         // The load order: the filament library first, because the others'
@@ -1670,34 +1677,16 @@ int GuideFrame::LoadProfileData()
                 LoadProfileFamily(PresetBundle::ORCA_FILAMENT_LIBRARY, (rsrc_vendor_dir / filament_library_name).string());
             loaded_vendors.insert(PresetBundle::ORCA_FILAMENT_LIBRARY);
 
-            boost::filesystem::directory_iterator endIter;
-            for (boost::filesystem::directory_iterator iter(vendor_dir); iter != endIter; iter++) {
-                if (!boost::filesystem::is_directory(*iter)) {
-                    wxString strVendor = from_u8(iter->path().string()).BeforeLast('.');
-                    strVendor          = strVendor.AfterLast('\\');
-                    strVendor          = strVendor.AfterLast('/');
-                    wxString strExtension = from_u8(iter->path().string()).AfterLast('.').Lower();
-                    if (strExtension.CmpNoCase("json") != 0 || loaded_vendors.find(w2s(strVendor)) != loaded_vendors.end())
-                        continue;
-                    LoadProfileFamily(w2s(strVendor), iter->path().string());
-                    loaded_vendors.insert(w2s(strVendor));
+            for (const auto& dir : {vendor_dir, rsrc_vendor_dir}) {
+                if (!boost::filesystem::exists(dir))
+                    continue;
+                for (const auto& name : vendor_names_in(dir)) {
+                    if (*m_cancel_token) return 0;
+                    const auto path = dir / (name + ".json");
+                    if (is_supported_system_vendor(name) && boost::filesystem::is_regular_file(path) &&
+                        loaded_vendors.insert(name).second)
+                        LoadProfileFamily(name, path.string());
                 }
-                if (*m_cancel_token) return 0;
-            }
-
-            boost::filesystem::directory_iterator others_endIter;
-            for (boost::filesystem::directory_iterator iter(rsrc_vendor_dir); iter != others_endIter; iter++) {
-                if (!boost::filesystem::is_directory(*iter)) {
-                    wxString strVendor = from_u8(iter->path().string()).BeforeLast('.');
-                    strVendor          = strVendor.AfterLast('\\');
-                    strVendor          = strVendor.AfterLast('/');
-                    wxString strExtension = from_u8(iter->path().string()).AfterLast('.').Lower();
-                    if (strExtension.CmpNoCase("json") != 0 || loaded_vendors.find(w2s(strVendor)) != loaded_vendors.end())
-                        continue;
-                    LoadProfileFamily(w2s(strVendor), iter->path().string());
-                    loaded_vendors.insert(w2s(strVendor));
-                }
-                if (*m_cancel_token) return 0;
             }
         }
 

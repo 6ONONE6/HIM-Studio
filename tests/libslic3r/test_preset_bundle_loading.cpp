@@ -24,6 +24,7 @@
 #include <catch2/catch_message.hpp>
 #include <catch2/generators/catch_generators.hpp>
 #include "libslic3r/PresetBundle.hpp"
+#include "libslic3r/SystemVendors.hpp"
 #include "libslic3r/IMEXHelpers.hpp"
 #include "libslic3r/ParallelResolve.hpp"
 #include "libslic3r/AppConfig.hpp"
@@ -8460,30 +8461,43 @@ void write_library_and_acme_filament(const fs::path &root)
 
 } // namespace
 
-TEST_CASE("A read-only load resolves a user preset against vendors installed as their cache alone", "[Preset][Bundle][Regression]")
+TEST_CASE("The HIM catalog hides legacy system printers but keeps their user presets usable", "[Preset][Bundle][Regression]")
 {
+    CHECK(is_supported_system_vendor("HIM"));
+    CHECK(is_supported_system_vendor("Custom"));
+    CHECK(is_supported_system_vendor(PresetBundle::ORCA_FILAMENT_LIBRARY));
+    CHECK_FALSE(is_supported_system_vendor("Acme"));
+
     ScopedTemporaryDir temp_dir;
-    const fs::path     data   = temp_dir.path() / "data";
-    const fs::path     system = data / PRESET_SYSTEM_DIR;
-    ScopedDataDir      scoped_data(data);
+    const fs::path data = temp_dir.path() / "data";
+    const fs::path system = data / PRESET_SYSTEM_DIR;
+    ScopedDataDir scoped_data(data);
     ScopedResourcesDir scoped_resources(temp_dir.path() / "resources");
     write_acme_printer_vendor(system, 33.);
-    reduce_vendors_to_caches(system, {"Acme"});
+    if (GENERATE(false, true))
+        reduce_vendors_to_caches(system, {"Acme"});
 
-    fs::create_directories(data / PRESET_USER_DIR / DEFAULT_USER_FOLDER_NAME / PRESET_PRINTER_NAME);
-    std::ofstream((data / PRESET_USER_DIR / DEFAULT_USER_FOLDER_NAME / PRESET_PRINTER_NAME / "My Acme.json").string())
+    const fs::path user = data / PRESET_USER_DIR / DEFAULT_USER_FOLDER_NAME / PRESET_PRINTER_NAME;
+    fs::create_directories(user);
+    std::ofstream((user / "My Acme.json").string())
         << R"({"type":"machine","name":"My Acme","from":"User","version":"2.3.0.0","inherits":"Acme Printer","printable_height":"123"})";
 
-    AppConfig    app_config;
+    AppConfig config;
+    config.set_variant("Acme", "Acme One", "0.4", true);
+    config.set("presets", PRESET_PRINTER_NAME, "Acme Printer");
     PresetBundle bundle;
-    std::string  errors;
-    bundle.load_presets(app_config, ForwardCompatibilitySubstitutionRule::EnableSilent, PresetBundle::PresetPreferences(),
-                        &errors, true);
-    CHECK(errors.empty());
-    const Preset *preset = bundle.printers.find_preset("My Acme");
-    REQUIRE(preset != nullptr);
-    CHECK_THAT(preset->config.opt_float("printable_height"), Catch::Matchers::WithinAbs(123., 1e-6));
-    CHECK_THAT(preset->config.opt_float("extruder_clearance_dist_to_rod"), Catch::Matchers::WithinAbs(33., 1e-6));
+    std::string errors;
+    bundle.load_presets(config, ForwardCompatibilitySubstitutionRule::EnableSilent, {}, &errors, true);
+    REQUIRE(errors.empty());
+    const Preset* parent = bundle.printers.find_preset("Acme Printer");
+    REQUIRE(parent != nullptr);
+    CHECK_FALSE(parent->is_visible);
+    CHECK(bundle.printers.get_selected_preset().name != parent->name);
+    const Preset* child = bundle.printers.find_preset("My Acme");
+    REQUIRE(child != nullptr);
+    CHECK(child->is_visible);
+    CHECK_THAT(child->config.opt_float("printable_height"), Catch::Matchers::WithinAbs(123., 1e-6));
+    CHECK_THAT(child->config.opt_float("extruder_clearance_dist_to_rod"), Catch::Matchers::WithinAbs(33., 1e-6));
 }
 
 TEST_CASE("A read-only load writes no preset cache", "[Preset][Bundle][Regression]")

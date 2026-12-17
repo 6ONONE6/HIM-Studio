@@ -41,6 +41,7 @@
 #include <nlohmann/json.hpp>
 #include "libslic3r/format.hpp"
 #include "libslic3r/Utils.hpp"
+#include "libslic3r/SystemVendors.hpp"
 #include "libslic3r/PresetBundle.hpp"
 #include "libslic3r/PresetCacheFormat.hpp"
 #include "libslic3r_version.h"
@@ -220,6 +221,8 @@ static bool is_vendor_wanted(const AppConfig::VendorMap &enabled_vendors,
                              const std::set<std::string> &explicitly_allowed,
                              const std::string &vendor_name)
 {
+    if (!is_supported_system_vendor(vendor_name))
+        return false;
     return vendor_name == PresetBundle::ORCA_DEFAULT_BUNDLE
         || vendor_name == PresetBundle::ORCA_FILAMENT_LIBRARY
         || enabled_vendors.find(vendor_name) != enabled_vendors.end()
@@ -1084,6 +1087,8 @@ void PresetUpdater::priv::check_installed_vendor_profiles() const
     // A vendor is named by its profile or, where the build ships preset caches
     // instead of the raw profile JSONs, by its cache alone.
     for (const std::string &vendor_name : vendor_names_in(rsrc_path)) {
+        if (!is_supported_system_vendor(vendor_name))
+            continue;
         const auto is_vendor_enabled = is_vendor_wanted(enabled_vendors, {}, vendor_name);
         if (is_vendor_installed(vendor_name)) {
             if (is_vendor_enabled) {
@@ -1425,7 +1430,7 @@ void PresetUpdater::sync(std::string http_url, std::string language, std::string
 void PresetUpdater::check_vendor_update(const std::string& vendor_id)
 {
     if (!p->enabled_config_update) return;
-    if (vendor_id.empty()) return;
+    if (!is_supported_system_vendor(vendor_id)) return;
     // Stealth mode can be switched off mid-session, so it is checked before the vendor is marked
     // as checked: the next printer change after that still queries the server.
     if (GUI::wxGetApp().app_config->get_stealth_mode()) return;
@@ -1530,7 +1535,7 @@ void PresetUpdater::priv::check_new_vendors(const std::set<std::string>& system_
         std::vector<NewVendorCandidate> candidates;
         for (auto it = response_json.begin(); it != response_json.end(); ++it) {
             const json& entry = it.value();
-            if (!entry.is_object())
+            if (!is_supported_system_vendor(it.key()) || !entry.is_object())
                 continue;
             std::string download_url_str = entry.value("download_url", std::string());
             if (download_url_str.empty())
