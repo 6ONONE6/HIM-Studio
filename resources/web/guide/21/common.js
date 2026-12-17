@@ -72,13 +72,10 @@ function HandleModelList( pVal )
 	if( !pVal.hasOwnProperty("model") )
 		return;
 
-	pModel=pVal['model'];
-
-	// ORCA ensure list correctly ordered
-	pModel = pModel.sort((a, b)=>(a["vendor"].localeCompare(b["vendor"])))
-	pModel = [ // move custom printers to top
-		...pModel.filter(i=>i.vendor === "Custom"),
-		...pModel.filter(i=>i.vendor !== "Custom")
+	// HIM Studio: show only HIM printers and generic templates, in that order.
+	pModel = [
+		...pVal.model.filter(model => model.vendor === "HIM"),
+		...pVal.model.filter(model => model.vendor === "Custom")
 	];
 	
 	let nTotal=pModel.length;
